@@ -1,0 +1,51 @@
+name: finora
+description: "A comprehensive finance management app with EMI tracking, expense management, and CIBIL score insights."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI & Icons
+  cupertino_icons: ^1.0.8
+  google_fonts: ^6.2.1
+  flutter_animate: ^4.5.0
+  lottie: ^3.1.2
+  flutter_svg: ^2.0.10+1
+  
+  # State Management
+  flutter_bloc: ^8.1.6
+  equatable: ^2.0.5
+  provider: ^6.1.2
+  
+  # Local Storage
+  sqflite: ^2.3.3+1
+  path: ^1.9.0
+  
+  # Navigation
+  go_router: ^14.2.7
+  
+  # Utils
+  intl: ^0.19.0
+  shared_preferences: ^2.2.3
+  flutter_local_notifications: ^17.2.3
+  timezone: ^0.9.4
+  image_picker: ^1.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - images/
+    - assets/animations/
+    - assets/icons/
